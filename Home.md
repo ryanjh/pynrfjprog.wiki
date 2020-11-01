@@ -8,5 +8,8 @@ docker run -it --rm pynrfjprog bash
 
 docker run -it --rm pynrfjprog python3 test_jlink.py 192.168.0.12 19020
 
+
+***
+
 SEGGER J-LINK Remote Server V6.62a
 * ./JLinkRemoteServer.exe
