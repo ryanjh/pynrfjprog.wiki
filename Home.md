@@ -6,9 +6,9 @@ docker run -it --rm pynrfjprog bash
 * pylink erase -t swd -d NRF52840_XXAA -i 192.168.0.12:19020
 * python3 /root/pylink/test_pylink.py
 
-docker run -it --rm pynrfjprog python3 test_jlink.py 192.168.0.12 19020 (pylink)
+docker run -it --rm pynrfjprog python3 test_jlink.py 192.168.0.12 19020 (JLink / libjlinkarm.so)
 
-docker run -it --rm pynrfjprog python3 test.py 0.0.0.0 19020 (pynrfjprog low level)
+docker run -it --rm pynrfjprog python3 test.py 0.0.0.0 19020 (pynrfjprog LowLevel / libnrfjprogdll.so)
 
 
 ***
