@@ -10,7 +10,7 @@ docker run -it --rm pynrfjprog bash
 # pynrfjprog
 docker run -it --rm pynrfjprog python3 test_jlink.py 192.168.0.12 19020 (JLink / libjlinkarm.so)
 
-docker run -it --rm pynrfjprog python3 test.py 0.0.0.0 19020 (pynrfjprog LowLevel / libnrfjprogdll.so)
+docker run -it --rm pynrfjprog python3 test.py 192.168.0.12 19020 (pynrfjprog LowLevel / libnrfjprogdll.so)
 
 
 ***
